@@ -26,6 +26,7 @@ concurrency:
 jobs:
   preview:
     if: >-
+      github.repository == 'ch6vip/novel-sound' &&
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'push' &&
       github.event.workflow_run.head_branch == 'master'
